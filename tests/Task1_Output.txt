@@ -1,18 +1,17 @@
 all order
+OrderID: 1 | Customer: Efe | Table: 1 | Items: 4 | Order Time: 1797978111306
+OrderID: 2 | Customer: Zeynep | Table: 2 | Items: 2 | Order Time: 1797978111306
+OrderID: 3 | Customer: Merve | Table: 3 | Items: 3 | Order Time: 1797978111306
+OrderID: 4 | Customer: Tunc | Table: 4 | Items: 2 | Order Time: 1797978111306
+OrderID: 5 | Customer: Berat | Table: 5 | Items: 5 | Order Time: 1797978111306
 
-OrderID: 1 | Customer: Efe | Table: 1 | Items: 4 | Order Time: 1797977063541
-OrderID: 2 | Customer: Zeynep | Table: 2 | Items: 2 | Order Time: 1797977063541
-OrderID: 3 | Customer: Merve | Table: 3 | Items: 3 | Order Time: 1797977063541
-OrderID: 4 | Customer: Tunc | Table: 4 | Items: 2 | Order Time: 1797977063541
-OrderID: 5 | Customer: Berat | Table: 5 | Items: 5 | Order Time: 1797977063541
-Removed
+Removed 2
 
 searched
-
-OrderID: 3 | Customer: Merve | Table: 3 | Items: 3 | Order Time: 1797977063541
+OrderID: 3 | Customer: Merve | Table: 3 | Items: 3 | Order Time: 1797978111306
 
 Current Order List
-OrderID: 1 | Customer: Efe | Table: 1 | Items: 4 | Order Time: 1797977063541
-OrderID: 3 | Customer: Merve | Table: 3 | Items: 3 | Order Time: 1797977063541
-OrderID: 4 | Customer: Tunc | Table: 4 | Items: 2 | Order Time: 1797977063541
-OrderID: 5 | Customer: Berat | Table: 5 | Items: 5 | Order Time: 1797977063541
+OrderID: 1 | Customer: Efe | Table: 1 | Items: 4 | Order Time: 1797978111306
+OrderID: 3 | Customer: Merve | Table: 3 | Items: 3 | Order Time: 1797978111306
+OrderID: 4 | Customer: Tunc | Table: 4 | Items: 2 | Order Time: 1797978111306
+OrderID: 5 | Customer: Berat | Table: 5 | Items: 5 | Order Time: 1797978111306

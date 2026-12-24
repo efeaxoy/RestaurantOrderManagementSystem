@@ -27,6 +27,34 @@ public class Main{
         System.out.println("\nCurrent Order List");
         testList.printList(); // print list members 
 
+        System.out.println("");
+        FoodQueue testQueue = new FoodQueue();
+        FoodRequest r1 = new FoodRequest(1, 2, System.currentTimeMillis());
+        FoodRequest r2 = new FoodRequest(2, 1, System.currentTimeMillis());
+        FoodRequest r3 = new FoodRequest(3, 3, System.currentTimeMillis());
+        FoodRequest r4 = new FoodRequest(4, 4, System.currentTimeMillis());
+        FoodRequest r5 = new FoodRequest(5, 5, System.currentTimeMillis());
+        FoodRequest r6 = new FoodRequest(6, 2, System.currentTimeMillis());
+        FoodRequest r7 = new FoodRequest(7, 1, System.currentTimeMillis());
+        FoodRequest r8 = new FoodRequest(8, 3, System.currentTimeMillis());
+        System.out.println("all requests");
+        testQueue.enqueue(r1);
+        testQueue.enqueue(r2);
+        testQueue.enqueue(r3);
+        testQueue.enqueue(r4);
+        testQueue.enqueue(r5);
+        testQueue.enqueue(r6);
+        testQueue.enqueue(r7);
+        testQueue.enqueue(r8);
 
+        testQueue.printQueue();
+        System.out.println("\nProcessed Requests");
+        System.out.println(testQueue.dequeue());
+        System.out.println(testQueue.dequeue());
+        System.out.println(testQueue.dequeue());
+    
+        System.out.println("Remaining requests");
+        testQueue.printQueue();
+        System.out.println("\n size:" + testQueue.size());
     }
 }

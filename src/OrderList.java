@@ -1,7 +1,7 @@
 public class OrderList {
     private Node head;
     private Node tail;
-    private int size;
+    public int size;
 
     public OrderList(){
         head = null; // because initially list does not contains nothing
@@ -45,8 +45,6 @@ public class OrderList {
                 }
             }
         }
-        
-
     }
 
     public Order findOrder(int id){
