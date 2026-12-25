@@ -3,13 +3,13 @@ public class FoodQueue {
     public FoodRequestNode rear;
     public int size;
 
-    public FoodQueue(){
+    public FoodQueue(){ // queue is empty
         front = null;
         rear = null;
         size = 0;
     }
 
-    public void enqueue(FoodRequest request){
+    public void enqueue(FoodRequest request){ // add as last one
         FoodRequestNode node = new FoodRequestNode(request);
 
         if(front == null){
@@ -22,7 +22,7 @@ public class FoodQueue {
         size += 1;
     }
 
-    public FoodRequest dequeue(){
+    public FoodRequest dequeue(){ // delete first node
         if(front == null){
             return null;
         }
@@ -35,7 +35,7 @@ public class FoodQueue {
         return fr;
     }
 
-    public int size(){
+    public int size(){ // show us queue's size
         return size;
     }
 

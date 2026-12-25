@@ -56,5 +56,44 @@ public class Main{
         System.out.println("Remaining requests");
         testQueue.printQueue();
         System.out.println("\n size:" + testQueue.size());
+
+
+
+        CompletedOrderStack testStack = new CompletedOrderStack();
+        CompletedOrderRecord s1 = new CompletedOrderRecord(123, "Efe", System.currentTimeMillis());
+        CompletedOrderRecord s2 = new CompletedOrderRecord(1234, "Merve", System.currentTimeMillis());
+        CompletedOrderRecord s3 = new CompletedOrderRecord(12345, "Tunc", System.currentTimeMillis());
+        CompletedOrderRecord s4 = new CompletedOrderRecord(234, "Ahmet", System.currentTimeMillis());
+        CompletedOrderRecord s5 = new CompletedOrderRecord(456, "Hulya", System.currentTimeMillis());
+
+
+        testStack.push(s1);
+        testStack.push(s2);
+        testStack.push(s3);
+        testStack.push(s4);
+        testStack.push(s5);
+        System.out.println("All completed order");
+        testStack.printStack();
+        System.out.println("Popped records");
+        System.out.println(testStack.pop());
+        System.out.println(testStack.pop());
+
+        System.out.println("viewed order");
+        System.out.println(testStack.peek());
+
+        System.out.println("Remaining Stack");
+
+        testStack.printStack();
+
+
+
+
+
+
+
+
+
+
+
     }
 }
