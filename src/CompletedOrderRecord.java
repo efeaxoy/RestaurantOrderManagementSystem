@@ -9,18 +9,6 @@ public class CompletedOrderRecord {
         this.completionTime = completionTime;
     }
 
-    public int getOrderId(){
-        return orderId;
-    }
-
-    public String getCustomerName(){
-        return customerName;
-    }
-
-    public long getCompletionTime(){
-        return completionTime;
-    }
-
      @Override
     public String toString() {
        return "OrderID: " +orderId + " | Customer: " + customerName + " | Completion Time: " + completionTime;

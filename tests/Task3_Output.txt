@@ -1,0 +1,16 @@
+
+All completed order
+OrderID: 456 | Customer: Hulya | Completion Time: 1798225555733
+OrderID: 234 | Customer: Ahmet | Completion Time: 1798225555733
+OrderID: 12345 | Customer: Tunc | Completion Time: 1798225555733
+OrderID: 1234 | Customer: Merve | Completion Time: 1798225555733
+OrderID: 123 | Customer: Efe | Completion Time: 1798225555733
+Popped records
+OrderID: 456 | Customer: Hulya | Completion Time: 1798225555733
+OrderID: 234 | Customer: Ahmet | Completion Time: 1798225555733
+viewed order
+OrderID: 12345 | Customer: Tunc | Completion Time: 1798225555733
+Remaining Stack
+OrderID: 12345 | Customer: Tunc | Completion Time: 1798225555733
+OrderID: 1234 | Customer: Merve | Completion Time: 1798225555733
+OrderID: 123 | Customer: Efe | Completion Time: 1798225555733

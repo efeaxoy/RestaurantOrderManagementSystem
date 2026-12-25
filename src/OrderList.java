@@ -1,6 +1,6 @@
 public class OrderList {
-    private Node head;
-    private Node tail;
+    public Node head;
+    public Node tail;
     public int size;
 
     public OrderList(){
@@ -24,7 +24,7 @@ public class OrderList {
     public void removeOrder(int id){
         if(head == null){
             return;
-        }else if(head.getData().getOrderId() == id){
+        }else if(head.data.orderId == id){
             head = head.next;
             if (head == null){tail = null;}
             size -= 1;
@@ -32,7 +32,7 @@ public class OrderList {
             Node current = head.next;
             Node previous = head;
             while(current != null){
-                if(current.getData().getOrderId() == id){
+                if(current.data.orderId == id){
                     previous.next = current.next;
                     if (current == tail){
                         tail = previous;
@@ -50,8 +50,8 @@ public class OrderList {
     public Order findOrder(int id){
         Node current = head;
         while(current != null){
-            if(current.getData().getOrderId() == id){
-                return current.getData();
+            if(current.data.orderId == id){
+                return current.data;
             }else{
                 current = current.next;
             }
@@ -62,9 +62,28 @@ public class OrderList {
     public void printList(){
         Node current = head;
         while(current != null){
-            System.out.println(current.getData());
+            System.out.println(current.data);
             current = current.next;
         }
+    }
+    public void sortByWaitingTime(){
+        for(int i = 0; i < size - 1; i++){
+            Node current = head;
+
+            while(current.next != null){
+                if(current.data.orderTime > current.next.data.orderTime){
+                    Order temp = current.data;
+                    current.data = current.next.data;
+                    current.next.data = temp;
+                }
+                current = current.next;
+
+            }
+
+        }
+        
+
+
     }
 
 }

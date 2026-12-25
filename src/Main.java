@@ -87,9 +87,25 @@ public class Main{
 
 
 
+        OrderList testList2 = new OrderList();
+        Order o1 = new Order(1,"Efe",1,2,7000L);
+        Order o2 = new Order(2,"Merve",2,3,4000L);
+        Order o3 = new Order(3,"Tunc",3,2,9000L);
+        Order o4 = new Order(4,"Ahmet",4,1,2000L);
+        Order o5 = new Order(5,"Hulya",5,3,6000L);
 
+        testList2.addOrder(o1);
+        testList2.addOrder(o2);
+        testList2.addOrder(o3);
+        testList2.addOrder(o4);
+        testList2.addOrder(o5);
 
+        System.out.println("\nBefore Sorting");
+        testList2.printList();
 
+        testList2.sortByWaitingTime();
+        System.out.println("\nAfter Sorting");
+        testList2.printList();
 
 
 
