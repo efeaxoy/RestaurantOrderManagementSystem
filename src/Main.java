@@ -1,10 +1,36 @@
+import java.util.Scanner;
+
 public class Main{
     public static void main(String[] args){
-        testTask1();
-        testTask2();
-        testTask3();
-        testTask4();
-        testEdgeCases();
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("==== Restaurant Order Management System ====");
+        System.out.println("1. Run all Tests");
+        System.out.println("2. Start Restaurant System");
+        System.out.println("0. Exit");
+        System.out.println("Enter your choice: ");
+        int choice = readInt(scanner);
+        switch(choice){
+            case 1:
+                testTask1();
+                testTask2();
+                testTask3();
+                testTask4();
+                testEdgeCases();
+                break;
+            
+            case 2:
+                runMenu(scanner);
+                break;
+
+            case 0:
+                System.out.println("Exiting System");
+                break;
+
+            default:
+                System.out.println("Invalid Choice");
+                break;
+        }
+        scanner.close();
     }
 
     public static void testTask1(){
@@ -179,6 +205,12 @@ public class Main{
         System.out.println("\nSorted Orders by Waiting Time");
         restaurant.sortByWaitingTime();
         restaurant.printOrders();
+        restaurant.printStatistics();
+
+        restaurant.removeOrder(5);
+        restaurant.printOrders();
+        restaurant.printFoodRequests();
+        restaurant.printStatistics();
 
     }
 
@@ -256,6 +288,167 @@ public class Main{
         equalTimeList.printList();
 
 
+        FoodQueue testQueue = new FoodQueue();
+        FoodRequest req1 = new FoodRequest(1, 2, 1000L);
+        FoodRequest req2 = new FoodRequest(2, 3, 2000L);
+        FoodRequest req3 = new FoodRequest(1, 1, 3000L);
+        FoodRequest req4 = new FoodRequest(3, 4, 4000L);
+        testQueue.enqueue(req1);
+        testQueue.enqueue(req2);
+        testQueue.enqueue(req3);
+        testQueue.enqueue(req4);
 
+        testQueue.printQueue();
+
+        testQueue.removeRequestByOrderId(1);
+        testQueue.printQueue();
+
+        System.out.println("Size: " + testQueue.size());
+
+    }
+
+    public static void runMenu(Scanner scanner){
+        RestaurantSystem restaurant = new RestaurantSystem();
+        boolean running = true;
+        while(running){
+            System.out.println("==== Restaurant Order Management System ====");
+            System.out.println("1. Add Order");
+            System.out.println("2. Cancel Order");
+            System.out.println("3. Find Order");
+            System.out.println("4. Display Active Orders");
+            System.out.println("5. Add Food Request");
+            System.out.println("6. Process Food Request");
+            System.out.println("7. Display Food Requests");
+            System.out.println("8. Complete Order");
+            System.out.println("9. Display Completed Orders");
+            System.out.println("10. Sort orders by waiting time");
+            System.out.println("11. Display Statistics");
+            System.out.println("0. Exit");
+
+            int choice = readInt(scanner);
+            switch(choice){
+                case 0:
+                    running = false;
+                    break;
+                
+                case 1:
+                    System.out.println("Enter Order Id: ");
+                    int orderId = readPositiveInt(scanner);
+                    scanner.nextLine();
+                    System.out.println("Enter Customer Name: ");
+                    String customerName = scanner.nextLine();
+                    while(customerName.isBlank()){
+                        System.out.println("Customer name cannot be empty. Enter name again: ");
+                        customerName = scanner.nextLine();
+                    }
+                    System.out.println("Enter Table Number: ");
+                    int tableNumber = readPositiveInt(scanner);
+                    System.out.println("Enter Item Count: ");
+                    int itemCount = readPositiveInt(scanner);
+
+                    long orderTime = System.currentTimeMillis();
+
+                    Order o = new Order(orderId, customerName, tableNumber, itemCount, orderTime);
+                    restaurant.addOrder(o);
+                    break;
+
+                case 2:
+                    System.out.println("Enter Order Id: ");
+                    int input = readPositiveInt(scanner);
+                    restaurant.removeOrder(input);
+                    break;
+
+                case 3:
+                    System.out.println("Enter Order Id:");
+                    int id = readPositiveInt(scanner);
+                    Order foundOrder = restaurant.findOrder(id);
+                    if(foundOrder == null){
+                        System.out.println("Order not found");
+                    }else{
+                        System.out.println(foundOrder);
+                    }
+                    break;
+
+                case 4:
+                    restaurant.printOrders();
+                    break;
+
+                case 5:
+                    System.out.println("Enter Order Id: ");
+                    int ord1 = readPositiveInt(scanner);
+                    System.out.println("Enter Food Request Count");
+                    int reqcount = readPositiveInt(scanner);
+                    long reqtime = System.currentTimeMillis();
+
+                    FoodRequest fr = new FoodRequest(ord1, reqcount, reqtime);
+                    restaurant.addFoodRequest(fr);
+                    break;                    
+
+                case 6:
+                    restaurant.processFoodRequest();
+                    break;
+                
+                case 7:
+                    restaurant.printFoodRequests();
+                    break;
+                
+                case 8:
+                    System.out.println("Enter Order Id");
+                    int completedId = readPositiveInt(scanner);
+                    Order completedOrder = restaurant.findOrder(completedId);
+                    if(completedOrder == null){
+                        System.out.println("Order not found");
+                    } else {
+                        String completedCustomerName = completedOrder.getCustomerName();
+                        long completionTime = System.currentTimeMillis();
+                        CompletedOrderRecord record = new CompletedOrderRecord(completedId, completedCustomerName, completionTime);
+                        restaurant.addCompletedOrder(record);
+                         System.out.println("Order completed");
+                    }
+                    break;
+
+                case 9:
+                    restaurant.printCompletedOrders();
+                    break;
+                    
+                case 10:
+                    restaurant.sortByWaitingTime();
+                    break;
+
+                case 11:
+                    restaurant.printStatistics();
+                    break;
+                
+                default:
+                    System.out.println("Invalid Choice");
+                    break;
+
+            }
+
+
+
+
+        }
+
+
+
+
+    }
+
+    public static int readInt(Scanner scanner){
+        while(scanner.hasNextInt() == false){
+            System.out.println("Invalid input. Enter a number:");
+            scanner.next();
+        }
+        return scanner.nextInt();
+    }
+
+    public static int readPositiveInt(Scanner scanner){
+        int value = readInt(scanner);
+        while(value <= 0){
+            System.out.println("Enter a positive integer:");
+            value = readInt(scanner);
+        }
+        return value;
     }
 }

@@ -48,4 +48,15 @@ public class FoodQueue {
         }
     }
 
+    public void removeRequestByOrderId(int id){
+        int initialSize = size;
+        for(int i = 0; i < initialSize; i++){
+            FoodRequest request;
+            request = dequeue();
+            if(request.getOrderId() != id){
+                enqueue(request);
+            }
+        }
+    }
+
 }

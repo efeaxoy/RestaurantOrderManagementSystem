@@ -1,0 +1,87 @@
+==== Restaurant Order Management System ====
+1. Run all Tests
+2. Start Restaurant System
+0. Exit
+Enter your choice: 
+==== Restaurant Order Management System ====
+1. Add Order
+2. Cancel Order
+3. Find Order
+4. Display Active Orders
+5. Add Food Request
+6. Process Food Request
+7. Display Food Requests
+8. Complete Order
+9. Display Completed Orders
+10. Sort orders by waiting time
+11. Display Statistics
+0. Exit
+Enter Order Id: 
+Enter Customer Name: 
+Enter Table Number: 
+Enter Item Count: 
+==== Restaurant Order Management System ====
+1. Add Order
+2. Cancel Order
+3. Find Order
+4. Display Active Orders
+5. Add Food Request
+6. Process Food Request
+7. Display Food Requests
+8. Complete Order
+9. Display Completed Orders
+10. Sort orders by waiting time
+11. Display Statistics
+0. Exit
+Enter Order Id
+Order completed
+==== Restaurant Order Management System ====
+1. Add Order
+2. Cancel Order
+3. Find Order
+4. Display Active Orders
+5. Add Food Request
+6. Process Food Request
+7. Display Food Requests
+8. Complete Order
+9. Display Completed Orders
+10. Sort orders by waiting time
+11. Display Statistics
+0. Exit
+Enter Order Id: 
+Enter Customer Name: 
+Enter Table Number: 
+Enter Item Count: 
+Order Id already exists
+==== Restaurant Order Management System ====
+1. Add Order
+2. Cancel Order
+3. Find Order
+4. Display Active Orders
+5. Add Food Request
+6. Process Food Request
+7. Display Food Requests
+8. Complete Order
+9. Display Completed Orders
+10. Sort orders by waiting time
+11. Display Statistics
+0. Exit
+==== Restaurant Statistics ====
+Active Orders: 0
+Pending Food Requests: 0
+Completed Orders: 1
+Total Orders: 1
+===============================
+==== Restaurant Order Management System ====
+1. Add Order
+2. Cancel Order
+3. Find Order
+4. Display Active Orders
+5. Add Food Request
+6. Process Food Request
+7. Display Food Requests
+8. Complete Order
+9. Display Completed Orders
+10. Sort orders by waiting time
+11. Display Statistics
+0. Exit

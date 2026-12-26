@@ -9,6 +9,10 @@ public class FoodRequest {
         this.requestTime = requestTime;
     }
 
+    public int getOrderId(){
+        return orderId;
+    }
+
     @Override
     public String toString() {
        return "OrderID: " +orderId + " | Food Request Count: " + FoodRequestCount + " | Request Time: " + requestTime;

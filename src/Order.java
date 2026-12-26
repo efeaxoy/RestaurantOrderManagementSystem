@@ -19,6 +19,9 @@ public class Order {
     public long getOrderTime(){
         return orderTime;
     }
+    public String getCustomerName(){
+        return customerName;
+    }
 
     @Override
     public String toString() {

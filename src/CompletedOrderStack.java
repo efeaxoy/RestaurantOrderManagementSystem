@@ -1,8 +1,10 @@
 public class CompletedOrderStack {
     private CompletedOrderNode top;
+    private int size;
 
     public CompletedOrderStack(){
         top = null;
+        size = 0;
     
     }
 
@@ -10,6 +12,7 @@ public class CompletedOrderStack {
         CompletedOrderNode node = new CompletedOrderNode(r);
         node.next = top;
         top = node;
+        size += 1;
     }
 
     public CompletedOrderRecord pop(){ // return top and remove it
@@ -19,6 +22,7 @@ public class CompletedOrderStack {
         CompletedOrderRecord r = top.data; // holds top's data 
 
         top = top.next; //moves top's reference to next node
+        size -= 1;
         return r;
 
     }
@@ -38,5 +42,20 @@ public class CompletedOrderStack {
             current = current.next;
         }
     }
+    public int size(){
+        return size;
+    }
+
+    public boolean containsOrderId(int id){
+        CompletedOrderNode current = top;
+        while(current != null){
+            if (current.data.getOrderId() == id){
+                return true;
+            }else {
+            current = current.next;
+            }
+        }   
+        return false;
+    } 
 
 }
