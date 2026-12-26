@@ -4,6 +4,7 @@ public class Main{
         testTask2();
         testTask3();
         testTask4();
+        testEdgeCases();
     }
 
     public static void testTask1(){
@@ -178,6 +179,83 @@ public class Main{
         System.out.println("\nSorted Orders by Waiting Time");
         restaurant.sortByWaitingTime();
         restaurant.printOrders();
+
+    }
+
+    public static void testEdgeCases(){
+        System.out.println("\nEdge Case Tests");
+        OrderList emptyList = new OrderList();
+        emptyList.removeOrder(1);
+        System.out.println("Remove From Empty List: " + emptyList.size());
+
+        System.out.println("Search for nonexistent order: " + emptyList.findOrder(99));
+        
+        emptyList.sortByWaitingTime();
+        System.out.println("Sorted empty list: " + emptyList.size());
+   
+        Order o1 = new Order(1, "TEST", 1, 1, 9000L);
+        Order o2 = new Order(2, "TEST2", 2, 2, 8000L);
+        Order o3 = new Order(3, "TEST3", 3, 3, 7000L);
+        Order o4 = new Order(4, "TEST4", 4, 4, 6000L);
+
+
+        emptyList.addOrder(o1);
+        emptyList.sortByWaitingTime();
+        System.out.println("Size of the list: " + emptyList.size());
+        emptyList.removeOrder(1);
+        System.out.println("Size of the list: " + emptyList.size());
+        emptyList.addOrder(o1);
+        System.out.println("Size of the list: " + emptyList.size());
+        emptyList.printList();
+        emptyList.addOrder(o2);
+        emptyList.addOrder(o3);
+        emptyList.removeOrder(1);
+        emptyList.printList();
+        emptyList.removeOrder(3);
+        emptyList.printList();
+        emptyList.addOrder(o4);
+        emptyList.printList();
+        System.out.println("size of list:" + emptyList.size());
+
+        FoodQueue emptyQueue = new FoodQueue();
+        System.out.println("Dequeue from empty queue: " + emptyQueue.dequeue());
+        System.out.println("queue size: " + emptyQueue.size());
+
+        FoodRequest r1 = new FoodRequest(1, 1, 1000L);
+        emptyQueue.enqueue(r1);
+        System.out.println("size of queue:" + emptyQueue.size());
+        emptyQueue.dequeue();
+        System.out.println("size of queue:" + emptyQueue.size());
+        emptyQueue.enqueue(r1);
+        emptyQueue.printQueue();
+        System.out.println("size of queue:" + emptyQueue.size());
+
+        CompletedOrderStack emptyStack = new CompletedOrderStack();
+        System.out.println(emptyStack.pop());
+        System.out.println(emptyStack.peek());
+
+        CompletedOrderRecord t1 = new CompletedOrderRecord(1, "Test", 5000L);
+        emptyStack.push(t1);
+        System.out.println(emptyStack.peek());
+        System.out.println(emptyStack.pop());
+        System.out.println(emptyStack.peek());
+        emptyStack.push(t1);
+        emptyStack.printStack();
+
+        OrderList equalTimeList = new OrderList();
+        Order or1 = new Order(1, "test1", 1, 1, 5000L);
+        Order or2 = new Order(2, "test2", 2, 2, 2000L);
+        Order or3 = new Order(3, "test3", 3, 3, 5000L);
+
+        equalTimeList.addOrder(or1);
+        equalTimeList.addOrder(or2);
+        equalTimeList.addOrder(or3);
+
+        equalTimeList.printList();
+        equalTimeList.sortByWaitingTime();
+        equalTimeList.printList();
+
+
 
     }
 }

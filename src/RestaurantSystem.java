@@ -20,11 +20,12 @@ public class RestaurantSystem {
     }
 
     public void addCompletedOrder(CompletedOrderRecord record){
+        // adding the completed order to stack and removing it from the list of active orders 
         completedOrderStack.push(record);
         orderList.removeOrder(record.getOrderId());
     }
 
-    public void processFoodRequest(){
+    public void processFoodRequest(){ // next order request's be processed with fifo
         FoodRequest foodRequest;
         foodRequest = foodQueue.dequeue();
         if (foodRequest == null){

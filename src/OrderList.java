@@ -7,13 +7,13 @@ public class OrderList {
         return size;
     }
 
-    public OrderList(){
-        head = null; // because initially list does not contains nothing
+    public OrderList(){ //initially the list is empty 
+        head = null; 
         tail = null;
         size = 0;
     }
 
-    public void addOrder(Order o){
+    public void addOrder(Order o){ // add elements without traversing the list by using tail
         Node node = new Node(o);
         if(head == null){
             head = node;
@@ -26,11 +26,13 @@ public class OrderList {
     }
 
     public void removeOrder(int id){
-        if(head == null){
-            return;
+        if(head == null){ // If list is empty, its mean there is no element to delete
+            return; 
         }else if(head.data.getOrderId() == id){
             head = head.next;
-            if (head == null){tail = null;}
+            if (head == null){
+                tail = null;
+            }
             size -= 1;
         } else {
             Node current = head.next;
@@ -39,7 +41,7 @@ public class OrderList {
                 if(current.data.getOrderId() == id){
                     previous.next = current.next;
                     if (current == tail){
-                        tail = previous;
+                        tail = previous; // when the delete a last node, tail updated
                     }
                     size -= 1;
                     return;
@@ -76,6 +78,7 @@ public class OrderList {
 
             while(current.next != null){
                 if(current.data.getOrderTime() > current.next.data.getOrderTime()){
+                    //swap order references without changing node connections
                     Order temp = current.data;
                     current.data = current.next.data;
                     current.next.data = temp;

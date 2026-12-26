@@ -12,7 +12,7 @@ public class CompletedOrderStack {
         top = node;
     }
 
-    public CompletedOrderRecord pop(){ // show us top and delete it
+    public CompletedOrderRecord pop(){ // return top and remove it
         if(top == null){
             return null;
         }
@@ -23,7 +23,7 @@ public class CompletedOrderStack {
 
     }
 
-    public CompletedOrderRecord peek(){ // show us top record not delete it
+    public CompletedOrderRecord peek(){ // return top record not remove it
         if(top == null){
             return null;
         } else{

@@ -1,0 +1,32 @@
+Edge Case Tests
+Remove From Empty List: 0
+Search for nonexistent order: null
+Sorted empty list: 0
+Size of the list: 1
+Size of the list: 0
+Size of the list: 1
+OrderID: 1 | Customer: TEST | Table: 1 | Items: 1 | Order Time: 9000
+OrderID: 2 | Customer: TEST2 | Table: 2 | Items: 2 | Order Time: 8000
+OrderID: 3 | Customer: TEST3 | Table: 3 | Items: 3 | Order Time: 7000
+OrderID: 2 | Customer: TEST2 | Table: 2 | Items: 2 | Order Time: 8000
+OrderID: 2 | Customer: TEST2 | Table: 2 | Items: 2 | Order Time: 8000
+OrderID: 4 | Customer: TEST4 | Table: 4 | Items: 4 | Order Time: 6000
+size of list:2
+Dequeue from empty queue: null
+queue size: 0
+size of queue:1
+size of queue:0
+OrderID: 1 | Food Request Count: 1 | Request Time: 1000
+size of queue:1
+null
+null
+OrderID: 1 | Customer: Test | Completion Time: 5000
+OrderID: 1 | Customer: Test | Completion Time: 5000
+null
+OrderID: 1 | Customer: Test | Completion Time: 5000
+OrderID: 1 | Customer: test1 | Table: 1 | Items: 1 | Order Time: 5000
+OrderID: 2 | Customer: test2 | Table: 2 | Items: 2 | Order Time: 2000
+OrderID: 3 | Customer: test3 | Table: 3 | Items: 3 | Order Time: 5000
+OrderID: 2 | Customer: test2 | Table: 2 | Items: 2 | Order Time: 2000
+OrderID: 1 | Customer: test1 | Table: 1 | Items: 1 | Order Time: 5000
+OrderID: 3 | Customer: test3 | Table: 3 | Items: 3 | Order Time: 5000
