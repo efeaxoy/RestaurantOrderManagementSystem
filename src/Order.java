@@ -1,9 +1,9 @@
 public class Order {
-    public int orderId; // unique order number
-    public String customerName;
-    public int tableNumber;
-    public int itemCount; //amount of food
-    public long orderTime; //time of order creation
+    private final int orderId; // unique order number
+    private final String customerName;
+    private final int tableNumber;
+    private int itemCount; //amount of food
+    private final long orderTime; //time of order creation
 
     public Order(int orderId, String customerName, int tableNumber, int itemCount, long orderTime){
         this.orderId = orderId;
@@ -11,6 +11,13 @@ public class Order {
         this.tableNumber = tableNumber;
         this.itemCount = itemCount;
         this.orderTime = orderTime;
+    }
+
+    public int getOrderId(){
+        return orderId;
+    }
+    public long getOrderTime(){
+        return orderTime;
     }
 
     @Override

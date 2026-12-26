@@ -1,7 +1,7 @@
 public class FoodQueue {
-    public FoodRequestNode front;
-    public FoodRequestNode rear;
-    public int size;
+    private FoodRequestNode front;
+    private FoodRequestNode rear;
+    private int size;
 
     public FoodQueue(){ // queue is empty
         front = null;

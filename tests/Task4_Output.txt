@@ -1,0 +1,52 @@
+
+Active Orders
+OrderID: 1 | Customer: Efe | Table: 1 | Items: 2 | Order Time: 7000
+OrderID: 2 | Customer: Merve | Table: 2 | Items: 3 | Order Time: 4000
+OrderID: 3 | Customer: Tunc | Table: 3 | Items: 2 | Order Time: 9000
+OrderID: 4 | Customer: Ahmet | Table: 4 | Items: 1 | Order Time: 2000
+OrderID: 5 | Customer: Hulya | Table: 5 | Items: 3 | Order Time: 6000
+OrderID: 6 | Customer: Berat | Table: 6 | Items: 4 | Order Time: 10000
+OrderID: 7 | Customer: Zeynep | Table: 7 | Items: 2 | Order Time: 1000
+OrderID: 8 | Customer: Mehmet | Table: 8 | Items: 5 | Order Time: 8000
+OrderID: 9 | Customer: Ali | Table: 9 | Items: 1 | Order Time: 3000
+OrderID: 10 | Customer: Ayse | Table: 10 | Items: 2 | Order Time: 5000
+
+Food Preparation Requests
+OrderID: 1 | Food Request Count: 2 | Request Time: 1798285031968
+OrderID: 2 | Food Request Count: 3 | Request Time: 1798285031968
+OrderID: 3 | Food Request Count: 2 | Request Time: 1798285031968
+OrderID: 4 | Food Request Count: 1 | Request Time: 1798285031968
+OrderID: 5 | Food Request Count: 3 | Request Time: 1798285031968
+
+Completed Orders
+OrderID: 10 | Customer: Ayse | Completion Time: 1798285031970
+OrderID: 9 | Customer: Ali | Completion Time: 1798285031970
+
+Remaining Active Orders
+OrderID: 1 | Customer: Efe | Table: 1 | Items: 2 | Order Time: 7000
+OrderID: 2 | Customer: Merve | Table: 2 | Items: 3 | Order Time: 4000
+OrderID: 3 | Customer: Tunc | Table: 3 | Items: 2 | Order Time: 9000
+OrderID: 4 | Customer: Ahmet | Table: 4 | Items: 1 | Order Time: 2000
+OrderID: 5 | Customer: Hulya | Table: 5 | Items: 3 | Order Time: 6000
+OrderID: 6 | Customer: Berat | Table: 6 | Items: 4 | Order Time: 10000
+OrderID: 7 | Customer: Zeynep | Table: 7 | Items: 2 | Order Time: 1000
+OrderID: 8 | Customer: Mehmet | Table: 8 | Items: 5 | Order Time: 8000
+
+Processed Food Request
+OrderID: 1 | Food Request Count: 2 | Request Time: 1798285031968
+OrderID: 2 | Food Request Count: 3 | Request Time: 1798285031968
+OrderID: 3 | Food Request Count: 2 | Request Time: 1798285031968
+OrderID: 4 | Food Request Count: 1 | Request Time: 1798285031968
+
+Remaining Food Requests
+OrderID: 5 | Food Request Count: 3 | Request Time: 1798285031968
+
+Sorted Orders by Waiting Time
+OrderID: 7 | Customer: Zeynep | Table: 7 | Items: 2 | Order Time: 1000
+OrderID: 4 | Customer: Ahmet | Table: 4 | Items: 1 | Order Time: 2000
+OrderID: 2 | Customer: Merve | Table: 2 | Items: 3 | Order Time: 4000
+OrderID: 5 | Customer: Hulya | Table: 5 | Items: 3 | Order Time: 6000
+OrderID: 1 | Customer: Efe | Table: 1 | Items: 2 | Order Time: 7000
+OrderID: 8 | Customer: Mehmet | Table: 8 | Items: 5 | Order Time: 8000
+OrderID: 3 | Customer: Tunc | Table: 3 | Items: 2 | Order Time: 9000
+OrderID: 6 | Customer: Berat | Table: 6 | Items: 4 | Order Time: 10000

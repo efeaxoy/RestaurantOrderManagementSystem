@@ -1,7 +1,7 @@
 public class RestaurantSystem {
-    OrderList orderList;
-    FoodQueue foodQueue;
-    CompletedOrderStack completedOrderStack;
+    private final OrderList orderList;
+    private final FoodQueue foodQueue;
+    private final CompletedOrderStack completedOrderStack;
 
     public RestaurantSystem(){
         orderList = new OrderList();
@@ -21,7 +21,7 @@ public class RestaurantSystem {
 
     public void addCompletedOrder(CompletedOrderRecord record){
         completedOrderStack.push(record);
-        orderList.removeOrder(record.orderId);
+        orderList.removeOrder(record.getOrderId());
     }
 
     public void processFoodRequest(){

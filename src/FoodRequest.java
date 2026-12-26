@@ -1,7 +1,7 @@
 public class FoodRequest {
-    public int orderId;
-    public int FoodRequestCount;
-    public long requestTime;
+    private final int orderId;
+    private final int FoodRequestCount;
+    private final long requestTime;
 
     public FoodRequest(int orderId, int FoodRequestCount, long requestTime){
         this.orderId = orderId;

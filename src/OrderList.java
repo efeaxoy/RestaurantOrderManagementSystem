@@ -1,7 +1,11 @@
 public class OrderList {
-    public Node head;
-    public Node tail;
-    public int size;
+    private Node head;
+    private Node tail;
+    private int size;
+
+    public int size(){
+        return size;
+    }
 
     public OrderList(){
         head = null; // because initially list does not contains nothing
@@ -24,7 +28,7 @@ public class OrderList {
     public void removeOrder(int id){
         if(head == null){
             return;
-        }else if(head.data.orderId == id){
+        }else if(head.data.getOrderId() == id){
             head = head.next;
             if (head == null){tail = null;}
             size -= 1;
@@ -32,7 +36,7 @@ public class OrderList {
             Node current = head.next;
             Node previous = head;
             while(current != null){
-                if(current.data.orderId == id){
+                if(current.data.getOrderId() == id){
                     previous.next = current.next;
                     if (current == tail){
                         tail = previous;
@@ -50,7 +54,7 @@ public class OrderList {
     public Order findOrder(int id){
         Node current = head;
         while(current != null){
-            if(current.data.orderId == id){
+            if(current.data.getOrderId() == id){
                 return current.data;
             }else{
                 current = current.next;
@@ -71,7 +75,7 @@ public class OrderList {
             Node current = head;
 
             while(current.next != null){
-                if(current.data.orderTime > current.next.data.orderTime){
+                if(current.data.getOrderTime() > current.next.data.getOrderTime()){
                     Order temp = current.data;
                     current.data = current.next.data;
                     current.next.data = temp;

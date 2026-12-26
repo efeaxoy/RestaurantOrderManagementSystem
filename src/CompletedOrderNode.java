@@ -1,5 +1,5 @@
 public class CompletedOrderNode {
-    CompletedOrderRecord data;
+    final CompletedOrderRecord data;
     CompletedOrderNode next;
 
 

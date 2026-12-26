@@ -1,5 +1,5 @@
 public class CompletedOrderStack {
-    CompletedOrderNode top;
+    private CompletedOrderNode top;
 
     public CompletedOrderStack(){
         top = null;

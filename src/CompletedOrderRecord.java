@@ -1,12 +1,16 @@
 public class CompletedOrderRecord {
-    public int orderId;
-    public String customerName;
-    public long completionTime;
+    private final int orderId;
+    private final String customerName;
+    private final long completionTime;
 
     public CompletedOrderRecord(int orderId, String customerName, long completionTime){
         this.orderId = orderId;
         this.customerName = customerName;
         this.completionTime = completionTime;
+    }
+
+    public int getOrderId(){
+        return orderId;
     }
 
      @Override
